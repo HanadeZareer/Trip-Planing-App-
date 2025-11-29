@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#98419BD3"
+    android:onClick="onSaveButton"
+    tools:context=".AddTrip">
+
+    <TextView
+        android:id="@+id/textView10"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:text="Add new trip"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- ID -->
+    <EditText
+        android:id="@+id/edtID"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="40dp"
+        android:layout_marginTop="40dp"
+        android:layout_marginEnd="40dp"
+        android:backgroundTint="#9B98A7"
+        android:ems="10"
+        android:hint="ID"
+        android:inputType="textPersonName"
+        android:minHeight="48dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/textView10" />
+
+    <!-- Destination -->
+    <EditText
+        android:id="@+id/edtDest"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="40dp"
+        android:layout_marginTop="40dp"
+        android:layout_marginEnd="40dp"
+        android:backgroundTint="#9B98A7"
+        android:ems="10"
+        android:hint="Destination"
+        android:inputType="textPersonName"
+        android:minHeight="48dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/edtID" />
+
+    <!-- Date label -->
+    <TextView
+        android:id="@+id/textView7"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:text="Date:"
+        app:layout_constraintStart_toStartOf="@id/edtDest"
+        app:layout_constraintTop_toBottomOf="@id/edtDest" />
+
+    <!-- Date button -->
+    <Button
+        android:id="@+id/btnDatePicker"
+        style="?android:spinnerStyle"
+        android:layout_width="0dp"
+        android:layout_height="47dp"
+        android:layout_marginTop="5dp"
+        android:backgroundTint="#AC88C0"
+        android:onClick="openDatePicker"
+        android:text="JAN 01 2025"
+        android:textColor="#000000"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="@id/edtDest"
+        app:layout_constraintStart_toStartOf="@id/edtDest"
+        app:layout_constraintTop_toBottomOf="@id/textView7" />
+
+    <!-- Time label -->
+    <TextView
+        android:id="@+id/textView8"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:text="Time:"
+        app:layout_constraintStart_toStartOf="@id/edtDest"
+        app:layout_constraintTop_toBottomOf="@id/btnDatePicker" />
+
+    <!-- Time button -->
+    <Button
+        android:id="@+id/btnTimePicker"
+        style="?android:spinnerStyle"
+        android:layout_width="0dp"
+        android:layout_height="47dp"
+        android:layout_marginTop="5dp"
+        android:backgroundTint="#AC88C0"
+        android:onClick="openTimePicker"
+        android:text="12:00"
+        android:textColor="#000000"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="@id/edtDest"
+        app:layout_constraintStart_toStartOf="@id/edtDest"
+        app:layout_constraintTop_toBottomOf="@id/textView8" />
+
+    <!-- Add Image text -->
+    <TextView
+        android:id="@+id/textView11"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:text="add image"
+        app:layout_constraintStart_toStartOf="@id/edtDest"
+        app:layout_constraintTop_toBottomOf="@id/btnTimePicker" />
+
+    <!-- ImageView -->
+    <ImageView
+        android:id="@+id/addImg"
+        android:layout_width="128dp"
+        android:layout_height="77dp"
+        android:layout_marginTop="10dp"
+        android:onClick="setOnInsertImg"
+        app:layout_constraintStart_toStartOf="@id/edtDest"
+        app:layout_constraintTop_toBottomOf="@id/textView11"
+        app:srcCompat="@android:drawable/ic_menu_gallery" />
+
+    <Button
+        android:id="@+id/button"
+        style="@style/Widget.AppCompat.Button.Colored"
+        android:layout_width="101dp"
+        android:layout_height="56dp"
+        android:text="Save"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/addImg" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
